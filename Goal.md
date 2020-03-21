@@ -25,7 +25,7 @@ WrappedGoal wrappedGoal = new FocessGoalItem(new MyGoal(...)).build(0,false);
 
 通过以上代码，你就可以创建一个可用于实体处理的Goal对象。
 
-除去`FocessGoalItem`，我们还提供了NMSGoalItem用于创建Minecraft本身提供的一些Goal对象。
+除了`FocessGoalItem`，我们还提供了NMSGoalItem用于创建Minecraft本身提供的一些Goal对象。
 
 ```
         
