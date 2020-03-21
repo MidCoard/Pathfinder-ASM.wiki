@@ -1,1 +1,1 @@
-### 你们的支持是对我们最大的帮助。如果有好的建议或者BUG，请一定要向我们提交**ISSUE**。
+### 你们的支持是对我们最大的帮助。如果有好的建议或者BUG，请一定要向我们提交[**ISSUE**](https://github.com/MIdCoard/Pathfinder-ASM/issues/new/choose)。
