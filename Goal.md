@@ -65,6 +65,7 @@ for (GoalItem goalItem:entity.getGoalSelector().getGoalItems())
     for (WrappedGoal wrappedGoal:entity.getGoalSelector().getGoal(goalItem))
         ...
 ```
+同样，通过`#getGoals`可以直接获得所有Goal对象。
 ### 给实体添加Goal
 使用 `#addGoal(WrappedGoal wrappedGoal)`来给实体添加Goal对象。
 ### 删除实体的Goal
