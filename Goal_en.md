@@ -14,15 +14,15 @@ This assumes that you have implemented a `MyGoal`.
 Through GoalItem we can build a Goal object that can be used for entity.
  Note that the Goal here is different from the `Goal` implemented in the code.
 
-`` `
+```
 WrappedGoal wrappedGoal = new FocessGoalItem (new MyGoal (...)). Build (0, false);
-`` `
+```
 
 With the above code, you can create a Goal object that can be used for entity.
 
 In addition to `FocessGoalItem`, we also provide NMSGoalItem for creating some Goal objects provided by Minecraft itself.
 
-`` `
+```
         
 import static com.focess.pathfinder.goals.NearestAttackableTargetGoalItem. *;
         
@@ -36,16 +36,16 @@ WrappedGoal wrappedGoal =
     .writeBoolean (true)
     .writeBoolean (CHECK_CAN_NAVIGATE)
     .writePredicate (TARGET_PREDICATE) .build (3, true);
-`` `
+```
 
 Just like this, you can get a Goal object. Note that here we all use the `#build (int priority, boolean isTarget)` method to build a Goal.
 Here ** priority ** refers to the priority of the Goal, and ** isTarget ** refers to whether the Goal is a Target type Goal.
 ## GoalSelector
 ### Get the GoalSelector of an entity
 I believe in the Deal with Entity part you already know how to get `GoalSelector` through PathfinderAPI.
-`` `
+```
 GoalSelector goalSelector = focessEntity.getGoalSelector ();
-`` `
+```
 
 
 
