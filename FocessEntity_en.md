@@ -16,4 +16,4 @@ GoalSelector goalSelector = focessEntity.getGoalSelector();
 ```
 
 With `GoalSelector` you can get and modify related information about the entity PathfinderGoal (also known as AI).
-For more details about PathfinderGoal and `GoalSelector`, please go to [Modify Goal] (https://github.com/MIdCoard/Pathfinder-ASM/wiki/Goal).
+For more details about PathfinderGoal and `GoalSelector`, please go to [Modify Goal](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Goal_en).
