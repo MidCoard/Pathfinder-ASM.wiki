@@ -9,6 +9,7 @@ If necessary, you need to resort to decompilation tools, or even anti-obfuscatio
 ## Goal
 ### Building Goal
 In PathfinderAPI, we provide you with an abstract class called Goal to customize PathfinderGoal.
+Normally, your `Goal` will use the path-finding method, we provide [Use Navigation](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Navigation_en).
 This assumes that you have implemented a `MyGoal`.
 
 Through GoalItem we can build a Goal object that can be used for entity.

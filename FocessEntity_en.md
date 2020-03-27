@@ -9,7 +9,7 @@ Entity entity = ...;
 FocessEntity focessEntity = EntityManager.getFocessEntity(entity);
 ```
 ## GoalSelector
-`FocessEntity` provides` #getGoalSelector () `method to obtain` GoalSelector` instance.
+`FocessEntity` provides `#getGoalSelector()` method to obtain `GoalSelector` instance.
 
 ```
 GoalSelector goalSelector = focessEntity.getGoalSelector();

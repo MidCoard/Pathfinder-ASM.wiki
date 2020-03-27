@@ -13,6 +13,11 @@
 * [Goal](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Goal)
 * [Goal in English](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Goal_en)
 
+## 使用Navigation(_Use Navigation_)
+
+* [Navigation](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Navigation)
+* [Navigation in English](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Navigation_en)
+
 ## 其他(_Other Things_)
 
 * [支持我们(Support Us)](https://afdian.net/@sumijie)

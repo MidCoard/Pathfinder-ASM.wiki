@@ -14,6 +14,7 @@
 ## Goal
 ### 构建Goal
 在PathfinderAPI中，我们为你提供了Goal这个抽象类，用以自定义PathfinderGoal。
+通常情况下，你的`Goal`会用到寻路方面的方法，我们提供了[使用Navigation](https://github.com/MIdCoard/Pathfinder-ASM/wiki/Navigation)。
 这里假设你已经实现了一个`MyGoal`。
 
 通过GoalItem我们可以来构建一个可以用于实体处理的Goal对象，注意这里的Goal与代码中
